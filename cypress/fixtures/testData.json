@@ -1,0 +1,27 @@
+{
+  "lists": [
+    "Backlog",
+    "To Do",
+    "Doing",
+    "Done"
+  ],
+  "tasks": [
+    {
+      "title": "Criar relatório",
+      "description": "Escrever relatório técnico do Kanban."
+    },
+    {
+      "title": "Automatizar testes",
+      "description": "Criar suite E2E com Cypress."
+    },
+    {
+      "title": "Revisão",
+      "description": "Revisar bugs e cenários edge."
+    }
+  ],
+  "tags": [
+    "frontend",
+    "bug",
+    "alta prioridade"
+  ]
+}

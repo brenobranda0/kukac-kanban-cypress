@@ -1,0 +1,17 @@
+{
+  "name": "kukac-kanban-cypress",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Cypress E2E tests for kanban-dusky-five.vercel.app challenge",
+  "scripts": {
+    "test": "cypress run",
+    "cy:open": "cypress open",
+    "ci": "cypress run --browser chrome"
+  },
+  "devDependencies": {
+    "@testing-library/cypress": "^10.0.2",
+    "cypress": "^13.17.0",
+    "cypress-drag-drop": "^1.1.0",
+    "cypress-real-events": "^1.13.0"
+  }
+}
